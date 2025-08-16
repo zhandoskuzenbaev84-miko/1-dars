@@ -1,0 +1,37 @@
+body{
+    background-color: brown;
+}
+.hg{
+    background-color: aqua;
+    text-align: center;
+    color: white;
+}
+.oq{
+    background-color: white;
+    width: 190px;
+    height: 190px;
+    border-radius: 3px;
+    text-align: center ;
+    
+}
+.tre{
+    width:200px ;
+}
+.oy{
+    background-color: white;
+    width: 190px;
+    height: 190px;
+    border-radius: 3px;
+    text-align: center;
+
+}
+.oi{
+    background-color: white;
+    width: 190px;
+    height: 190px;
+    border-radius: 3px;
+    text-align: center;
+}
+.form{
+    background-color: bisque;
+}
